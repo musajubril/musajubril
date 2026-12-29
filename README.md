@@ -6,13 +6,13 @@
   <br /><br />
 
   <a href="https://musajubril.name.ng">
-    <img src="https://img.shields.io/badge/Portfolio-musajubril.name.ng-C8A97E?style=flat-square&logo=vercel&logoColor=111112&labelColor=18181A" alt="Portfolio" />
+    <img src="https://img.shields.io/badge/Portfolio-musajubril.name.ng-C8A97E?style=flat-square&logo=vercel&logoColor=C8A97E&labelColor=18181A" alt="Portfolio" />
   </a>
   <a href="https://www.linkedin.com/in/musa-jubril/">
     <img src="https://img.shields.io/badge/LinkedIn-musa--jubril-0A66C2?style=flat-square&logo=linkedin&logoColor=white&labelColor=18181A" alt="LinkedIn" />
   </a>
   <a href="mailto:musa4jubril@gmail.com">
-    <img src="https://img.shields.io/badge/Email-musa4jubril%40gmail.com-F5F4F0?style=flat-square&logo=gmail&logoColor=111112&labelColor=18181A" alt="Email" />
+    <img src="https://img.shields.io/badge/Email-musa4jubril%40gmail.com-F5F4F0?style=flat-square&logo=gmail&logoColor=F5F4F0&labelColor=18181A" alt="Email" />
   </a>
   <a href="https://www.npmjs.com/~musajubril">
     <img src="https://img.shields.io/badge/NPM-Open%20Source%20Packages-CB3837?style=flat-square&logo=npm&logoColor=white&labelColor=18181A" alt="NPM" />

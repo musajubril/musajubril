@@ -1,0 +1,65 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="300" viewBox="0 0 1200 300" fill="none" role="img" aria-label="Musa Jubril — Full-Stack Software Engineer">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1200" y2="300" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#0E0E10" />
+      <stop offset="55%" stop-color="#131316" />
+      <stop offset="100%" stop-color="#0B0B0D" />
+    </linearGradient>
+    <radialGradient id="glow" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(960 95) rotate(135) scale(460 280)">
+      <stop offset="0%" stop-color="#C8A97E" stop-opacity="0.18" />
+      <stop offset="55%" stop-color="#C8A97E" stop-opacity="0.04" />
+      <stop offset="100%" stop-color="#C8A97E" stop-opacity="0" />
+    </radialGradient>
+    <pattern id="grid" width="60" height="60" patternUnits="userSpaceOnUse">
+      <path d="M 60 0 L 0 0 0 60" fill="none" stroke="#2A2A2E" stroke-width="0.7" stroke-opacity="0.55" />
+    </pattern>
+  </defs>
+
+  <!-- Canvas -->
+  <rect width="1200" height="300" rx="8" fill="url(#bg)" />
+  <rect width="1200" height="300" rx="8" fill="url(#grid)" />
+  <rect width="1200" height="300" rx="8" fill="url(#glow)" />
+  <rect x="0.5" y="0.5" width="1199" height="299" rx="7.5" stroke="#2A2A2E" />
+
+  <!-- Architectural corner marks -->
+  <path d="M24 24 H44 M24 24 V44" stroke="#C8A97E" stroke-width="1.5" stroke-opacity="0.75" />
+  <path d="M1176 24 H1156 M1176 24 V44" stroke="#C8A97E" stroke-width="1.5" stroke-opacity="0.75" />
+  <path d="M24 276 H44 M24 276 V256" stroke="#2A2A2E" stroke-width="1.5" />
+  <path d="M1176 276 H1156 M1176 276 V256" stroke="#2A2A2E" stroke-width="1.5" />
+
+  <!-- Top eyebrow & status pill -->
+  <rect x="64" y="48" width="7" height="7" fill="#C8A97E" />
+  <text x="82" y="55" fill="#8E8D8A" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="12" letter-spacing="2.2">FULL-STACK SOFTWARE ENGINEER  //  LAGOS, NG · REMOTE WORLDWIDE</text>
+
+  <rect x="936" y="38" width="200" height="26" rx="2" fill="#18181A" stroke="#2A2A2E" />
+  <circle cx="954" cy="51" r="3.5" fill="#34D399" />
+  <text x="968" y="55" fill="#DCDAD5" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="10.5" letter-spacing="1.2">OPEN TO SELECT ROLES</text>
+
+  <!-- Main Name & Tagline -->
+  <text x="64" y="138" fill="#F5F4F0" font-family="Georgia, 'Times New Roman', serif" font-size="60" font-weight="400" letter-spacing="-0.8">Musa Jubril</text>
+  <text x="66" y="176" fill="#DCDAD5" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="18" font-weight="400">
+    Building scalable web apps, multi-tenant SaaS systems, and open-source TypeScript tooling.
+  </text>
+
+  <!-- Right-side architectural accent stack -->
+  <rect x="876" y="96" width="260" height="96" rx="2" fill="#141416" stroke="#2A2A2E" />
+  <text x="894" y="119" fill="#C8A97E" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="10" letter-spacing="1.6">CORE STACK</text>
+  <line x1="894" y1="129" x2="1118" y2="129" stroke="#2A2A2E" stroke-width="1" />
+  <text x="894" y="150" fill="#F5F4F0" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="12">Angular · React · Next.js</text>
+  <text x="894" y="172" fill="#B5B3AD" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="12">TypeScript · Node · MongoDB</text>
+
+  <!-- Bottom telemetry bar -->
+  <line x1="64" y1="220" x2="1136" y2="220" stroke="#2A2A2E" stroke-width="1" />
+
+  <text x="64" y="246" fill="#8E8D8A" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="10" letter-spacing="1.4">EXPERIENCE</text>
+  <text x="64" y="266" fill="#F5F4F0" font-family="Georgia, 'Times New Roman', serif" font-size="16">5+ Years Production</text>
+
+  <text x="310" y="246" fill="#8E8D8A" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="10" letter-spacing="1.4">OPEN SOURCE</text>
+  <text x="310" y="266" fill="#F5F4F0" font-family="Georgia, 'Times New Roman', serif" font-size="16">2 Published NPM Packages</text>
+
+  <text x="604" y="246" fill="#8E8D8A" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="10" letter-spacing="1.4">FOCUS</text>
+  <text x="604" y="266" fill="#F5F4F0" font-family="Georgia, 'Times New Roman', serif" font-size="16">Frontend · APIs · AI Workflows</text>
+
+  <text x="936" y="246" fill="#8E8D8A" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="10" letter-spacing="1.4">PORTFOLIO</text>
+  <text x="936" y="266" fill="#C8A97E" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="13.5">musajubril.name.ng ↗</text>
+</svg>
